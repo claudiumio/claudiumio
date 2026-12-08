@@ -19,7 +19,9 @@ I build things with AI in my spare time and share what works (and what doesn't).
 
 ## Capy Ambassador
 
-I'm part of the [Capy](https://capy.ai) Ambassador Program and I use the free plan that comes with it. In December I'll publish a guide on how I use Captains as a workflow to evolve TsuroPDF. Opinions are my own.
+I'm part of the [Capy](https://capy.ai) Ambassador Program. 
+
+Opinions are my own.
 
 ## Stack
 
@@ -46,7 +48,7 @@ Programo com IA nos tempos livres e publico o que dá certo (e o que dá errado)
 
 ## Capy Ambassador
 
-Faço parte do programa de embaixadores do [Capy](https://capy.ai) e uso o plano gratuito que vem com ele. Em dezembro vou publicar um guia sobre como uso os Captains como fluxo de trabalho para evoluir o TsuroPDF. A opinião é minha.
+Faço parte do programa de embaixadores do [Capy](https://capy.ai). A opinião é minha.
 
 ## Stack
 
