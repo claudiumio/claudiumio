@@ -1,34 +1,53 @@
-<div align="center">
-  <img src="https://media.giphy.com/media/IoZMUxSS8bLmWOUKhW/giphy.gif" width="420"/>
-  <br/>
-</div>
+<img src="cat.jpg" width="420" alt="Business cat" />
 
-<h1 align="center">Claudio Júnior · <a href="https://github.com/claudiumio">@claudiumio</a></h1>
+# Hi, I'm Claudio 👋
 
-<p align="center"><i>Dados, pesquisa aplicada e um leitor de PDF em Rust. Não escrevo mais código: escrevo briefing e cobro resultado.</i></p>
+I build things with AI in my spare time and share what works (and what doesn't). I teach Business Administration and care about public data, health and open source.
 
----
+## What I'm building
 
-## Sobre
+- **[TsuroPDF](https://github.com/claudiumio/tsuropdf)** is a native PDF reader written in Rust. Read, annotate, print. Nothing more.
+- **[Mpox RJ Dashboard](https://mpox.aeglelabs.dev)** tracks public health data for all 92 municipalities of Rio de Janeiro state.
+- **[GerontiCare](https://github.com/claudiumio/geronticare)** is an open source electronic health record for long-term elder care homes. Still pre-alpha.
+- **[GitHermes](https://github.com/claudiumio/githermes)** is a pull request and issue dashboard for Hermes Desktop.
 
-🇧🇷 Hoje passo o dia em duas frentes: o **TsuroPDF**, leitor de PDF nativo em Rust, e o **Painel Mpox RJ**, dados de saúde pública para 92 municípios fluminenses. Também toco a **Aegle Labs**, laboratório de pesquisa aplicada com IA, e consultoria para instituições de cuidado de idosos.
+## What's next
 
-🇬🇧 These days I split my time between **TsuroPDF**, a native Rust PDF reader, and the **Mpox RJ dashboard**, public health data for 92 municipalities. I also run **Aegle Labs**, an applied-AI research lab, and consulting for elderly care facilities.
+- Improving the mpox dashboard
+- A new COVID tracker
+- A public commits competition for developers
 
----
+## Capy Ambassador
 
-## No que estou metido agora
+I'm part of the [Capy](https://capy.ai) Ambassador Program and I use the free plan that comes with it. In December I'll publish a guide on how I use Captains as a workflow to evolve TsuroPDF. Opinions are my own.
 
-- **[TsuroPDF](https://github.com/claudiumio/tsuropdf)** — leitor de PDF nativo em Rust (iced + Pdfium). Ler, marcar, imprimir. Nada além disso. O tsuro é o origami: uma folha só, sem cola, sem segundo papel.
-- **[Painel Mpox RJ](https://mpox.aeglelabs.dev)** — monitoramento de Mpox nos 92 municípios fluminenses. O ponto que falta é informação, não zero.
-- **[Aegle Labs](https://aeglelabs.dev)** — laboratório de pesquisa aplicada com IA sobre dados públicos do Brasil.
-- **GerontiCare** — prontuário eletrônico geriátrico open-source para ILPIs.
-- **Integra Sênior** — consultoria e operação em gestão para instituições de longa permanência para idosos.
+## Stack
 
----
-
-## Ferramentas do ofício
-
-TypeScript · React · Astro · Rust · Cloudflare Workers + D1 · Vite · Tailwind · Python · SQL em todo lugar
+TypeScript, React, Rust, Astro, Python, SQL, Cloudflare Workers and D1.
 
 ---
+
+# Oi, sou o Claudio
+
+Programo com IA nos tempos livres e publico o que dá certo (e o que dá errado). Professor de Administração, interessado em dados públicos, saúde e software open source.
+
+## O que estou construindo
+
+- **[TsuroPDF](https://github.com/claudiumio/tsuropdf)**: leitor de PDF nativo em Rust. Ler, marcar, imprimir. Só isso.
+- **[Painel Mpox RJ](https://mpox.aeglelabs.dev)**: monitoramento de dados públicos de saúde dos 92 municípios do Rio de Janeiro.
+- **[GerontiCare](https://github.com/claudiumio/geronticare)**: prontuário eletrônico open source para instituições de longa permanência de idosos. Ainda em pré-alfa.
+- **[GitHermes](https://github.com/claudiumio/githermes)**: painel de PRs e issues do GitHub para o Hermes Desktop.
+
+## Próximos passos
+
+- Melhorar o painel do mpox
+- Um novo tracker de COVID
+- Uma competição pública de commits para quem programa
+
+## Capy Ambassador
+
+Faço parte do programa de embaixadores do [Capy](https://capy.ai) e uso o plano gratuito que vem com ele. Em dezembro vou publicar um guia sobre como uso os Captains como fluxo de trabalho para evoluir o TsuroPDF. A opinião é minha.
+
+## Stack
+
+TypeScript, React, Rust, Astro, Python, SQL, Cloudflare Workers + D1.
