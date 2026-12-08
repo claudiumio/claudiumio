@@ -1,4 +1,4 @@
-<img src="cat.jpg" width="420" alt="Business cat" />
+<img src="https://drive.google.com/thumbnail?id=1B5g977uc70nFuQiqWdFOYId8ILadlDwG&sz=w1000" width="420" alt="Business cat" />
 
 # Hi, I'm Claudio 👋
 
